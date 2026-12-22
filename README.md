@@ -30,3 +30,7 @@ This project analyzes employee data using Python, Pandas, NumPy, Matplotlib, and
 
 ## Technologies Used
 Python, Pandas, NumPy, Matplotlib, Jupyter Notebook, Git, and GitHub.
+
+## Development Status
+
+Employee data analysis is ready for review on the main branch.
