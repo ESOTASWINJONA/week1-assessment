@@ -34,3 +34,5 @@ Python, Pandas, NumPy, Matplotlib, Jupyter Notebook, Git, and GitHub.
 ## Development Status
 
 Employee data analysis completed on the feature branch.
+
+Employee data analysis is ready for review on the main branch.
